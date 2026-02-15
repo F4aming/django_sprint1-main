@@ -1,0 +1,19 @@
+{% load static %}
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Post</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+  </head>
+  <body>
+    <main class="container">
+      <article>
+        <h1>{{ post.location }} — {{ post.date }}</h1>
+        <p>{{ post.text }}</p>
+      </article>
+    </main>
+  </body>
+  </html>
+
+
